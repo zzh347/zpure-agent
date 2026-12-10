@@ -1,0 +1,43 @@
+{
+    "tool-name": "read",
+    "description": "读取文件内容。可以读取文本文件的全部内容或指定行范围。",
+    "parameters": [
+        {
+            "name": "path",
+            "type": "string",
+            "explanation": "要读取的文件路径（相对或绝对路径）"
+        },
+        {
+            "name": "start_line",
+            "type": "number",
+            "explanation": "起始行号（从 1 开始），不指定则从第一行开始"
+        },
+        {
+            "name": "end_line",
+            "type": "number",
+            "explanation": "结束行号（包含），不指定则读取到文件末尾"
+        }
+    ],
+    "results": [
+        {
+            "name": "content",
+            "type": "string",
+            "explanation": "文件内容"
+        },
+        {
+            "name": "lines",
+            "type": "number",
+            "explanation": "读取的行数"
+        },
+        {
+            "name": "total_lines",
+            "type": "number",
+            "explanation": "文件总行数"
+        },
+        {
+            "name": "error",
+            "type": "string",
+            "explanation": "错误信息（如果有）"
+        }
+    ]
+}

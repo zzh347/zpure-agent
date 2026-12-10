@@ -1,0 +1,38 @@
+{
+    "tool-name": "write",
+    "description": "创建新文件或完全覆盖现有文件的内容。如果父目录不存在会自动创建。",
+    "parameters": [
+        {
+            "name": "path",
+            "type": "string",
+            "explanation": "要写入的文件路径（相对或绝对路径）"
+        },
+        {
+            "name": "content",
+            "type": "string",
+            "explanation": "要写入的文件内容"
+        }
+    ],
+    "results": [
+        {
+            "name": "success",
+            "type": "boolean",
+            "explanation": "是否写入成功"
+        },
+        {
+            "name": "path",
+            "type": "string",
+            "explanation": "写入的文件路径"
+        },
+        {
+            "name": "bytes_written",
+            "type": "number",
+            "explanation": "写入的字节数"
+        },
+        {
+            "name": "error",
+            "type": "string",
+            "explanation": "错误信息（如果有）"
+        }
+    ]
+}

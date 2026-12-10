@@ -1,0 +1,43 @@
+{
+    "tool-name": "bash",
+    "description": "执行 bash 命令并返回输出结果。可以用于运行系统命令、查看文件、执行脚本等操作。",
+    "parameters": [
+        {
+            "name": "command",
+            "type": "string",
+            "explanation": "要执行的 bash 命令"
+        },
+        {
+            "name": "cwd",
+            "type": "string",
+            "explanation": "命令执行的目录"
+        },
+        {
+            "name": "timeout",
+            "type": "number",
+            "explanation": "命令执行超时时间（秒），默认为 30 秒"
+        }
+    ],
+    "results": [
+        {
+            "name": "stdout",
+            "type": "string",
+            "explanation": "命令的标准输出"
+        },
+        {
+            "name": "stderr",
+            "type": "string",
+            "explanation": "命令的标准错误输出"
+        },
+        {
+            "name": "returncode",
+            "type": "number",
+            "explanation": "命令的返回码，0 表示成功"
+        },
+        {
+            "name": "error",
+            "type": "string",
+            "explanation": "执行过程中的错误信息（如果有）"
+        }
+    ]
+}

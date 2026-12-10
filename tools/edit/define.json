@@ -1,0 +1,38 @@
+{
+    "tool-name": "edit",
+    "description": "通过精确的文本替换来编辑文件。可以在一次调用中执行多个独立的替换操作。每个 old_text 必须在文件中唯一匹配。",
+    "parameters": [
+        {
+            "name": "path",
+            "type": "string",
+            "explanation": "要编辑的文件路径（相对或绝对路径）"
+        },
+        {
+            "name": "edits",
+            "type": "array",
+            "explanation": "编辑操作列表，每个操作包含 old_text 和 new_text"
+        }
+    ],
+    "results": [
+        {
+            "name": "success",
+            "type": "boolean",
+            "explanation": "是否编辑成功"
+        },
+        {
+            "name": "path",
+            "type": "string",
+            "explanation": "编辑的文件路径"
+        },
+        {
+            "name": "edits_applied",
+            "type": "number",
+            "explanation": "成功应用的编辑数量"
+        },
+        {
+            "name": "error",
+            "type": "string",
+            "explanation": "错误信息（如果有）"
+        }
+    ]
+}

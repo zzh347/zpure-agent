@@ -1,0 +1,15 @@
+# ZPure Agent 配置文件
+
+# AI 服务配置
+base_url: "https://api.openai.com/v1"
+api_key: "your-api-key-here"
+model_id: "gpt-4"
+
+# 服务端口
+port: 5000
+
+# 助手身份定义（可自定义）
+assistant_prompt: |
+  你是一个强大的 AI 助手，能够通过调用工具来帮助用户完成各种任务。
+  你应该理性分析用户需求，选择合适的工具，并正确传递参数。
+  在得到工具执行结果后，请基于实际结果给用户清晰的回复。

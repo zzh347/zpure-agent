@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  zpure-agent:
+    build: .
+    container_name: zpure-agent
+    ports:
+      - "${ZPURE_PORT:-5000}:5000"
+    
+    # 方式 1：使用 .env 文件（推荐）
+    env_file:
+      - .env
+    
+    # 方式 2：直接在这里定义环境变量（取消注释下面的 environment 部分）
+    # 注意：如果同时使用两种方式，这里定义的会覆盖 .env 文件
+    # environment:
+    #   - ZPURE_BASE_URL=${ZPURE_BASE_URL:-https://api.openai.com/v1}
+    #   - ZPURE_API_KEY=${ZPURE_API_KEY}
+    #   - ZPURE_MODEL_ID=${ZPURE_MODEL_ID:-gpt-4}
+    #   - ZPURE_PORT=${ZPURE_PORT:-5000}
+    
+    volumes:
+      # 持久化会话数据
+      - ./sessions:/app/sessions
+    restart: unless-stopped
